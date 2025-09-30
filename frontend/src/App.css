@@ -1,0 +1,48 @@
+.app-container{
+  max-width: 600px;
+  margin: 24px auto;
+  font-family: system-ui, sans-serif;
+
+}
+
+
+.form-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.form-box textarea {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  resize: none;
+}
+.form-box button {
+  align-self: flex-end;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  background: #1d9bf0; /* Twitterブルー */
+  color: white;
+  cursor: pointer;
+}
+
+.post-item {
+  background: #f9f9f9;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+.post-actions {
+  margin-top: 6px;
+  display: flex;
+  gap: 8px;
+}
+.post-actions button {
+  padding: 4px 8px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
